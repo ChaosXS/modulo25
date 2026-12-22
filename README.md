@@ -1,11 +1,14 @@
-# Módulo 25 — estrutura inicial
+# Módulo 25 — prática de JavaScript
 
-![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=for-the-badge&logo=javascript&logoColor=white)
+Exercício independente de gerenciamento de catálogo, usando arrays, buscas, objetos, funções puras e validação de estoque. O repositório não continha um enunciado original; este exercício não pretende reproduzir uma atividade oficial do curso.
 
-Repositório reservado para a prática de JavaScript. O arquivo `main.js` está vazio nesta revisão.
+## Executar
 
-## Como executar ou explorar
+Requer Node.js 18 ou superior. Não possui dependências externas.
 
-Ainda não há funcionalidade para executar.
+```bash
+node main.js
+node --test main.test.js
+```
 
-Projeto de estudo. A execução não foi validada nesta revisão.
+Os testes verificam filtro, busca, totalização, venda sem mutação e tratamento de erros.
